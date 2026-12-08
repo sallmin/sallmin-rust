@@ -3,9 +3,7 @@ use laravel::testing::prelude::*;
 
 #[laravel::test]
 async fn guests_are_redirected_from_the_admin_contacts_page(app: Application) {
-    app.get("/admin/contacts")
-        .await
-        .assert_redirect_to("/login");
+    app.get("/admin/contacts").await.assert_redirect_to("/login");
 }
 
 #[laravel::test]

@@ -7,10 +7,7 @@ async fn users_can_log_in(app: Application) -> laravel::Result<()> {
 
     let response = app
         .post("/login")
-        .form([
-            ("email", user.email.as_str()),
-            ("password", "password"),
-        ])
+        .form([("email", user.email.as_str()), ("password", "password")])
         .await;
 
     response.assert_redirect_to("/admin/contacts");

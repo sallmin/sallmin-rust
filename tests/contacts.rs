@@ -6,10 +6,7 @@ use serde_json::json;
 #[laravel::test]
 async fn visitors_can_submit_a_contact_message(app: Application) -> laravel::Result<()> {
     app.post("/contacts")
-        .form([
-            ("email", "friend@example.com"),
-            ("message", "Let's build something."),
-        ])
+        .form([("email", "friend@example.com"), ("message", "Let's build something.")])
         .await
         .assert_redirect_to("/");
 
@@ -50,10 +47,7 @@ async fn contact_submissions_are_rate_limited(app: Application) -> laravel::Resu
     }
 
     app.post("/contacts")
-        .form([
-            ("email", "blocked@example.com"),
-            ("message", "One too many."),
-        ])
+        .form([("email", "blocked@example.com"), ("message", "One too many.")])
         .await
         .assert_status(429)
         .assert_error::<TooManyAttempts>();

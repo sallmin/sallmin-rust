@@ -114,10 +114,7 @@ export default function Home() {
                 <>
                     <hr className="mx-auto w-2/3 border-white/15" />
 
-                    <section
-                        className="animate-fade-up relative z-10 mx-4 py-12 sm:py-16"
-                        id="contact"
-                    >
+                    <section className="animate-fade-up relative z-10 mx-4 py-12 sm:py-16" id="contact">
                         <div className="relative mx-auto min-h-56 max-w-xl">
                             <div
                                 className={`transition-all duration-500 ease-out ${
@@ -127,12 +124,7 @@ export default function Home() {
                                 }`}
                                 aria-hidden={sent}
                             >
-                                <Form
-                                    action="/contacts"
-                                    method="post"
-                                    onSuccess={() => setSent(true)}
-                                    resetOnSuccess
-                                >
+                                <Form action="/contacts" method="post" onSuccess={() => setSent(true)} resetOnSuccess>
                                     {({ errors, processing }) => (
                                         <>
                                             <div className="grid grid-cols-1 gap-x-8 gap-y-6">
@@ -155,7 +147,9 @@ export default function Home() {
                                                         />
                                                     </div>
                                                     {errors.email && (
-                                                        <small className="mt-1 block text-red-400">{errors.email}</small>
+                                                        <small className="mt-1 block text-red-400">
+                                                            {errors.email}
+                                                        </small>
                                                     )}
                                                 </div>
                                                 <div>

@@ -230,7 +230,12 @@ export default function Home() {
                         ))}
                     </div>
                     <p className="text-center text-xs text-white/50">sallm.in</p>
-                    <p className="text-center text-[10px] text-white/35">Powered by Laravel Rust</p>
+                    <p className="flex items-center justify-center gap-1.5 text-[10px] text-white/35">
+                        Powered by Laravel Rust
+                        <span className="rounded-full border border-white/20 px-1.5 py-px text-[9px] font-semibold tracking-wider text-white/60">
+                            BETA
+                        </span>
+                    </p>
                 </div>
             </footer>
         </div>

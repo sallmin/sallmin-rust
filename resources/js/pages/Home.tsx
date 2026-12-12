@@ -76,7 +76,8 @@ export default function Home() {
                         </a>
                     </p>
                     <p className="mx-auto mt-5 max-w-md text-pretty text-base leading-relaxed font-light tracking-tight text-white/85 sm:max-w-xl sm:text-lg">
-                        12+ years of experience in building innovative solutions across 130+ projects.
+                        Building software for 12+ years. SaaS, AI agents, automation and everything in between. Family
+                        first, code second. Forever curious.
                     </p>
                     <p className="mt-3 text-balance font-normal tracking-tight text-white/90">
                         founder{' '}

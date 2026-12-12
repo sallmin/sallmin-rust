@@ -19,7 +19,7 @@ pub fn configure() -> ApplicationBuilder {
             head.defaults(
                 Head::new()
                     .description(
-                        "12+ years of experience in building innovative solutions across 100+ projects. Family first, Hello World second.",
+                        "Building software for 12+ years. SaaS, AI agents, automation and everything in between. Family first, code second. Forever curious.",
                     )
                     .canonical()
                     .og_type(OgType::Website)
